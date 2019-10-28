@@ -25,6 +25,7 @@ The players can:
   6. See the PokeDEX (the index of all of Pokémon ).
   7. Add new Pokémon to player.
   8. Join a RaidBattle to fight the boss Pokémon.
+  9. Search the Pokémon in a particular gym
   
 
 The developer can:
