@@ -44,7 +44,8 @@ Our database also supports users to interact with each other:
   4. the user can send a gift to other users.
 
 **API EndPoint:**[https://pokeapi.co/](https://pokeapi.co/).
-This website provides a RESTful API interface to highly detailed objects built from thousands of lines of data related to Pokémon. We specifically cover the video game franchise. Using this website, you can consume information on Pokémon, their moves, abilities, types, egg groups and much, much more.
+
+This website provides a RESTful API interface to highly detailed objects built from thousands of lines of data related to Pokémon. We specifically cover the video game franchise. Using this website, you can consume information on Pokémon, their moves, abilities, types, egg groups, and much more.
 
 They currently have tens of thousands of individual items in our database, including:
 * Moves
