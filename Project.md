@@ -43,6 +43,8 @@ Our database also supports users to interact with each other:
   3. the user can write feedback to the developer.
   4. the user can send a gift to other users.
 
+![](https://github.com/QuanweiHao/cs5200_fall2019_Group33/blob/master/Pokemon.png)
+
 **API EndPoint:**[https://pokeapi.co/](https://pokeapi.co/).
 
 This website provides a RESTful API interface to highly detailed objects built from thousands of lines of data related to Pokémon. We specifically cover the video game franchise. Using this website, you can consume information on Pokémon, their moves, abilities, types, egg groups, and much more.
