@@ -1,0 +1,1 @@
+![](https://github.com/QuanweiHao/cs5200_fall2019_Group33/blob/master/Pokemon.png)
