@@ -24,6 +24,7 @@ The players can:
   7. Add new Pokémon to player.
   8. Join a RaidBattle to fight the boss Pokémon.
   9. Search the Pokémon in a particular gym
+  10. See items, drop or use the item
   
 
 The developer can:
